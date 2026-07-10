@@ -364,7 +364,7 @@ assets/register.png
 assets/add-note.png
 ```
 
-![Add Note](assets/Demo.png)
+![Add Note](assets/Demo2.png)
 
 ---
 
